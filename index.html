@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Arouna Bamba</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: sans-serif; color:#222; }
+    nav { background:#1a1a2e; padding:1rem 2rem; display:flex; gap:2rem; position:sticky; top:0; }
+    nav a { color:#e8c47a; text-decoration:none; font-size:.9rem; }
+    nav a:hover { text-decoration:underline; }
+    section { padding:3rem 2rem; border-bottom:1px solid #ddd; }
+    h1 { font-size:2.5rem; margin-bottom:.5rem; }
+    h2 { font-size:1.6rem; margin-bottom:1rem; color:#1a1a2e; }
+    p { color:#555; line-height:1.7; margin-bottom:.8rem; }
+    .skills { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1rem; list-style:none; }
+    .skills li { background:#1a1a2e; color:#e8c47a; padding:.3rem .8rem; border-radius:3px; font-size:.8rem; }
+    video { width:100%; max-width:500px; margin-top:1rem; border-radius:4px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; }
+    .card { border:1px solid #ddd; border-radius:4px; padding:1.2rem; }
+    .card h3 { margin-bottom:.4rem; }
+    .card p { font-size:.85rem; }
+    table { width:100%; border-collapse:collapse; font-size:.9rem; }
+    th { background:#1a1a2e; color:#e8c47a; padding:.7rem 1rem; text-align:left; }
+    td { padding:.7rem 1rem; border-bottom:1px solid #eee; color:#444; }
+    form { display:flex; flex-direction:column; gap:.8rem; max-width:500px; }
+    label { font-size:.85rem; color:#555; }
+    input, textarea, select { padding:.7rem; border:1px solid #ccc; border-radius:3px; font-family:inherit; width:100%; }
+    button { padding:.8rem 2rem; background:#1a1a2e; color:#e8c47a; border:none; border-radius:3px; cursor:pointer; }
+    button:hover { opacity:.85; }
+    footer { background:#1a1a2e; color:#aaa; text-align:center; padding:1.5rem; font-size:.85rem; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">Accueil</a>
+  <a href="#about">À propos</a>
+  <a href="#work">Travail</a>
+  <a href="#resume">CV</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h1>Bonjour, je suis Arouna Bamba 👋</h1>
+  <p>Développeur web passionné basé à Abidjan. Je crée des interfaces modernes et fonctionnelles.</p>
+  <a href="#work" style="color:#1a1a2e;font-weight:bold;">→ Voir mes projets</a>
+</section>
+
+<section id="about">
+  <h2>À propos</h2>
+  <p>Développeur front-end avec 3 ans d'expérience, spécialisé en HTML, CSS et JavaScript.</p>
+  <ul class="skills">
+    <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Figma</li><li>Git</li>
+  </ul>
+  <video controls>
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"/>
+    Votre navigateur ne supporte pas la vidéo.
+  </video>
+</section>
+
+<section id="work">
+  <h2>Travail</h2>
+  <div class="cards">
+    <div class="card"><h3>MarketIvoire</h3><p>Plateforme e-commerce pour artisans ivoiriens.</p></div>
+    <div class="card"><h3>HealthTrack</h3><p>Dashboard de suivi santé en temps réel.</p></div>
+    <div class="card"><h3>EduCI</h3><p>App d'apprentissage pour étudiants francophones.</p></div>
+  </div>
+</section>
+
+<section id="resume">
+  <h2>CV</h2>
+  <table>
+    <thead><tr><th>Période</th><th>Poste</th><th>Lieu</th></tr></thead>
+    <tbody>
+      <tr><td>2024–prés.</td><td>Développeur Freelance</td><td>Abidjan</td></tr>
+      <tr><td>2022–2024</td><td>UI Developer — AgenceTech CI</td><td>Abidjan</td></tr>
+      <tr><td>2019–2022</td><td>Licence Informatique — INPHB</td><td>Yamoussoukro</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form action="#" method="POST">
+    <label>Nom</label>
+    <input type="text" name="nom" placeholder="Votre nom" required/>
+    <label>Email</label>
+    <input type="email" name="email" placeholder="vous@exemple.com" required/>
+    <label>Sujet</label>
+    <select name="sujet">
+      <option value="">Choisir…</option>
+      <option>Nouveau projet</option>
+      <option>Collaboration</option>
+      <option>Autre</option>
+    </select>
+    <label>Message</label>
+    <textarea name="message" rows="4" placeholder="Votre message…" required></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Arouna Bamba — Tous droits réservés</p>
+  <p style="margin-top:.4rem;">
+    <a href="#home" style="color:#e8c47a;margin:0 .5rem;">Accueil</a>
+    <a href="#about" style="color:#e8c47a;margin:0 .5rem;">À propos</a>
+    <a href="#work" style="color:#e8c47a;margin:0 .5rem;">Travail</a>
+    <a href="#contact" style="color:#e8c47a;margin:0 .5rem;">Contact</a>
+  </p>
+</footer>
+
+</body>
+</html>
